@@ -90,5 +90,4 @@ Things to submit:
 
 Have a question you don't see here? Email your instructor!
 
-Based upon Dr. Keyser’s Original<br/>
 Revised Fall 2025 SNR
