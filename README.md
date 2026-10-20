@@ -22,6 +22,7 @@ Example output (using inputs `2:56`, `12`, `*`):
 Enter the time: 2:56
 Choose the clock type (12 or 24): 12
 Enter your preferred character: *
+
 ***   *** ***  A  M   M
   * : *   *   A A MM MM
 ***   *** *** AAA M M M
@@ -34,6 +35,7 @@ Example output (using inputs `13:49`, `24`):
 Enter the time: 13:49
 Choose the clock type (12 or 24): 24
 Enter your preferred character:
+
  1  333   4 4 999
 11    3 : 4 4 9 9
  1  333   444 999
@@ -47,6 +49,7 @@ Enter the time: 19:08
 Choose the clock type (12 or 24): 12
 Enter your preferred character: i
 Character not permitted! Try again: $
+
 $$$   $$$ $$$ PPP M   M
   $ : $ $ $ $ P P MM MM
   $   $ $ $$$ PPP M M M
